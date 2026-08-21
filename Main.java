@@ -1,7 +1,5 @@
 import java.util.*;
 
-import java.util.ArrayList;
-
 public class Main {
     public int nOcorrencias(ArrayList<Integer> l, Integer el){
         int count = 0;
